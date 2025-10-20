@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>UD - Unique Designer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>UD (Unique Designer)</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="store.html">Store</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Welcome to Unique Designer</h2>
+    <p>Build your portfolio, sell your Canva designs, and grow your creative business with UD.</p>
+    <a href="store.html" class="btn">Go to Store</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Unique Designer | All rights reserved</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>UD Store - Unique Designer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>UD Store</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="store.html">Store</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Your Design Store</h2>
+    <p>Showcase your Canva designs here. Add product images, prices, and details.</p>
+
+    <div class="payment-box">
+      <h3>Payment Method</h3>
+      <p>Pay via UPI: <strong>6000757968@fam</strong></p>
+      <a href="upi://pay?pa=6000757968@fam&pn=UniqueDesigner&cu=INR" class="btn">Pay Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Unique Designer | All rights reserved</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact - Unique Designer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Contact Us</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="store.html">Store</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Get in Touch</h2>
+    <p>Call or WhatsApp: <strong>6000757968</strong></p>
+    <p>Pay via UPI: <strong>6000757968@fam</strong></p>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Unique Designer | All rights reserved</p>
+  </footer>
+</body>
+</html>
